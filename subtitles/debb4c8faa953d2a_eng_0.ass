@@ -1,0 +1,169 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.56,0:00:03.44,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:06.76,0:00:07.76,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:00:10.51,0:00:12.39,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:00:13.22,0:00:15.05,Default,,0,0,0,,Ahhh!
+Dialogue: 0,0:00:16.97,0:00:19.05,Default,,0,0,0,,Agghhh!
+Dialogue: 0,0:00:19.14,0:00:21.10,Default,,0,0,0,,-Oof!\N-[crash]
+Dialogue: 0,0:00:22.64,0:00:24.52,Default,,0,0,0,,Ugh...
+Dialogue: 0,0:00:24.60,0:00:27.02,Default,,0,0,0,,Agh...
+Dialogue: 0,0:00:27.10,0:00:28.85,Default,,0,0,0,,[Optimus] Alpha...Trion?
+Dialogue: 0,0:00:28.93,0:00:31.93,Default,,0,0,0,,Alpha Trion, is that you?
+Dialogue: 0,0:00:34.89,0:00:36.77,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:38.10,0:00:39.56,Default,,0,0,0,,[gasp!]
+Dialogue: 0,0:00:39.64,0:00:41.72,Default,,0,0,0,,[sinister music plays]
+Dialogue: 0,0:00:47.26,0:00:49.22,Default,,0,0,0,,No!\N[echoes]
+Dialogue: 0,0:00:53.06,0:00:55.06,Default,,0,0,0,,-He moved!\N-Ratchet!
+Dialogue: 0,0:00:55.14,0:00:57.39,Default,,0,0,0,,Optimus needs medical attention!
+Dialogue: 0,0:00:57.47,0:00:59.30,Default,,0,0,0,,Ratchet?
+Dialogue: 0,0:01:01.47,0:01:03.39,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:01:19.39,0:01:21.72,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:25.31,0:01:27.39,Default,,0,0,0,,[Starscream] Ughhh!
+Dialogue: 0,0:01:27.47,0:01:30.43,Default,,0,0,0,,Welcome to your new home,\NStarscream.
+Dialogue: 0,0:01:30.51,0:01:33.47,Default,,0,0,0,,Huh? What? Fools!
+Dialogue: 0,0:01:33.56,0:01:36.94,Default,,0,0,0,,Feel the power of the Allspark!
+Dialogue: 0,0:01:37.97,0:01:39.76,Default,,0,0,0,,Ah!
+Dialogue: 0,0:01:39.85,0:01:42.39,Default,,0,0,0,,You feel that? Ugh!
+Dialogue: 0,0:01:42.47,0:01:46.01,Default,,0,0,0,,Uhh! I do! It feels like...
+Dialogue: 0,0:01:46.10,0:01:48.39,Default,,0,0,0,,[both] Starscream's crazy!
+Dialogue: 0,0:01:48.47,0:01:51.39,Default,,0,0,0,,Oh-ha-ha-ha!
+Dialogue: 0,0:01:51.47,0:01:53.76,Default,,0,0,0,,The Allspark! The power...
+Dialogue: 0,0:01:53.85,0:01:55.43,Default,,0,0,0,,...it's gone!
+Dialogue: 0,0:01:55.51,0:01:58.39,Default,,0,0,0,,Because of Optimus!
+Dialogue: 0,0:01:58.47,0:02:00.01,Default,,0,0,0,,That's right.
+Dialogue: 0,0:02:00.10,0:02:02.81,Default,,0,0,0,,And you better hope Optimus\Nrecovers.
+Dialogue: 0,0:02:08.31,0:02:11.02,Default,,0,0,0,,He's been like this since he\Nused the Matrix of Leadership.
+Dialogue: 0,0:02:11.10,0:02:13.27,Default,,0,0,0,,Why does the Allspark\Nnot heal him?
+Dialogue: 0,0:02:13.35,0:02:15.27,Default,,0,0,0,,Because there's nothing wrong\Nwith his spark.
+Dialogue: 0,0:02:15.35,0:02:17.73,Default,,0,0,0,,[sigh] It must be the Matrix.
+Dialogue: 0,0:02:17.81,0:02:20.69,Default,,0,0,0,,I'm not sure if there's anything\Nwe can do to help him.
+Dialogue: 0,0:02:39.85,0:02:42.48,Default,,0,0,0,,Okay. We're all clear on\NOptimus' plan.
+Dialogue: 0,0:02:42.56,0:02:44.94,Default,,0,0,0,,-Windblade, we ready to go?\N-We're ready.
+Dialogue: 0,0:02:45.01,0:02:47.18,Default,,0,0,0,,Everything is set.
+Dialogue: 0,0:02:48.01,0:02:50.14,Default,,0,0,0,,Yeah, let's do this!
+Dialogue: 0,0:02:50.22,0:02:51.97,Default,,0,0,0,,Red team, report!
+Dialogue: 0,0:02:52.06,0:02:53.89,Default,,0,0,0,,Windblade, ready.
+Dialogue: 0,0:02:53.97,0:02:56.64,Default,,0,0,0,,-Jetfire, ready.\N-Prowl, confirmed.
+Dialogue: 0,0:02:56.72,0:03:00.47,Default,,0,0,0,,-Bee and Cheetor are ready.\N-Red five standing by!
+Dialogue: 0,0:03:00.56,0:03:02.48,Default,,0,0,0,,Red team cleared for launch!
+Dialogue: 0,0:03:06.72,0:03:10.05,Default,,0,0,0,,[jet engines roar]
+Dialogue: 0,0:03:10.14,0:03:12.81,Default,,0,0,0,,[Windblade] Remember, only\Nthe shuttle with the Allspark
+Dialogue: 0,0:03:12.89,0:03:14.97,Default,,0,0,0,,has to make it\Nto the Spacebridge.
+Dialogue: 0,0:03:17.35,0:03:19.52,Default,,0,0,0,,[Windblade] The Decepticons\Nwill have to destroy us all
+Dialogue: 0,0:03:19.60,0:03:22.39,Default,,0,0,0,,if they want to stop us!
+Dialogue: 0,0:03:22.47,0:03:25.01,Default,,0,0,0,,Destroy them all!
+Dialogue: 0,0:03:29.51,0:03:31.68,Default,,0,0,0,,[engine roars]
+Dialogue: 0,0:03:37.43,0:03:39.93,Default,,0,0,0,,[Grimlock] Red team clear!\NGo for the SpaceBridge!
+Dialogue: 0,0:03:40.01,0:03:42.30,Default,,0,0,0,,[siren sounds]
+Dialogue: 0,0:03:42.39,0:03:44.35,Default,,0,0,0,,We have a problem!
+Dialogue: 0,0:04:00.72,0:04:02.68,Default,,0,0,0,,[lasers blast]
+Dialogue: 0,0:04:10.18,0:04:11.81,Default,,0,0,0,,[boom]
+Dialogue: 0,0:04:11.89,0:04:14.89,Default,,0,0,0,,Ya see that? I got 'em! I--
+Dialogue: 0,0:04:14.97,0:04:16.76,Default,,0,0,0,,[zap]
+Dialogue: 0,0:04:17.35,0:04:19.39,Default,,0,0,0,,[boom]
+Dialogue: 0,0:04:19.47,0:04:22.35,Default,,0,0,0,,Red Five is down!\NWatch your tails!
+Dialogue: 0,0:04:22.43,0:04:24.35,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:04:26.06,0:04:27.94,Default,,0,0,0,,We're not gonna let them\Nstop us!
+Dialogue: 0,0:04:28.01,0:04:29.80,Default,,0,0,0,,We keep going no matter the--
+Dialogue: 0,0:04:30.85,0:04:32.73,Default,,0,0,0,,[boom]
+Dialogue: 0,0:04:33.76,0:04:35.51,Default,,0,0,0,,Prowl! No!
+Dialogue: 0,0:04:35.60,0:04:38.43,Default,,0,0,0,,Red Four is down!\NProtect the package!
+Dialogue: 0,0:04:38.51,0:04:40.43,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:04:46.72,0:04:49.72,Default,,0,0,0,,Ha! These 'Cons\Ndon't know how to fly.
+Dialogue: 0,0:04:52.51,0:04:54.05,Default,,0,0,0,,[boom]
+Dialogue: 0,0:04:54.14,0:04:56.89,Default,,0,0,0,,They know how to fly\Ninto each other.
+Dialogue: 0,0:04:56.97,0:04:58.93,Default,,0,0,0,,We're gonna make it!
+Dialogue: 0,0:04:59.01,0:05:01.22,Default,,0,0,0,,[Bumblebee] Sweet soulless Prime!
+Dialogue: 0,0:05:03.18,0:05:04.81,Default,,0,0,0,,[pew, pew]
+Dialogue: 0,0:05:04.89,0:05:05.89,Default,,0,0,0,,Gah!
+Dialogue: 0,0:05:08.97,0:05:11.10,Default,,0,0,0,,Aaaaaooohhhh!
+Dialogue: 0,0:05:12.10,0:05:13.89,Default,,0,0,0,,Gah! It hurts!
+Dialogue: 0,0:05:13.97,0:05:16.80,Default,,0,0,0,,Bumblebee! Are you alright?
+Dialogue: 0,0:05:16.89,0:05:18.81,Default,,0,0,0,,Oh, it hurts me too!
+Dialogue: 0,0:05:18.89,0:05:21.14,Default,,0,0,0,,Oh no we're doomed!
+Dialogue: 0,0:05:21.22,0:05:23.14,Default,,0,0,0,,-Aaahhh!\N-[boom]
+Dialogue: 0,0:05:25.47,0:05:27.35,Default,,0,0,0,,Agh!
+Dialogue: 0,0:05:29.06,0:05:30.56,Default,,0,0,0,,My friends we've lost Red Two!
+Dialogue: 0,0:05:30.64,0:05:33.64,Default,,0,0,0,,You must continue\Nwith your mission!
+Dialogue: 0,0:05:33.72,0:05:36.10,Default,,0,0,0,,Jetfire, watch out!
+Dialogue: 0,0:05:36.18,0:05:37.97,Default,,0,0,0,,[boom, boom]
+Dialogue: 0,0:05:40.01,0:05:41.84,Default,,0,0,0,,No!
+Dialogue: 0,0:05:41.93,0:05:43.97,Default,,0,0,0,,Well done, Autobot thespians!
+Dialogue: 0,0:05:44.06,0:05:46.10,Default,,0,0,0,,-Woo-woo-woo!\N-Woohoo! Yeah!
+Dialogue: 0,0:05:47.18,0:05:48.60,Default,,0,0,0,,Great job, team!
+Dialogue: 0,0:05:48.68,0:05:51.56,Default,,0,0,0,,You've bought us the time\Nwe need to escape.
+Dialogue: 0,0:05:51.64,0:05:53.47,Default,,0,0,0,,The shuttles have\Nsuccessfully drawn
+Dialogue: 0,0:05:53.56,0:05:55.85,Default,,0,0,0,,the Nemesis away\Nfrom the Spacebridge.
+Dialogue: 0,0:05:55.93,0:05:58.72,Default,,0,0,0,,-[Teletraan-X] Hooray!\N-Then let's do this!
+Dialogue: 0,0:05:59.97,0:06:01.76,Default,,0,0,0,,[engine roars]
+Dialogue: 0,0:06:11.81,0:06:14.64,Default,,0,0,0,,[Hot Rod] Wooo-hoooo!
+Dialogue: 0,0:06:14.72,0:06:17.43,Default,,0,0,0,,We are now on a direct course\Nto the SpaceBridge.
+Dialogue: 0,0:06:17.51,0:06:19.34,Default,,0,0,0,,And then to Cybertron!
+Dialogue: 0,0:06:19.43,0:06:21.39,Default,,0,0,0,,-[all] Woooo! Woo-hoo!\N-Alright!
+Dialogue: 0,0:06:22.76,0:06:24.68,Default,,0,0,0,,I wish Optimus could see this.
+Dialogue: 0,0:06:33.35,0:06:35.27,Default,,0,0,0,,[ethereal chanting]
+Dialogue: 0,0:06:49.72,0:06:52.93,Default,,0,0,0,,Lord Megatron. Scans indicate\Nthe Allspark is not here.
+Dialogue: 0,0:06:53.01,0:06:55.59,Default,,0,0,0,,What? Noooooo!
+Dialogue: 0,0:06:58.64,0:07:01.43,Default,,0,0,0,,I've got an unidentified object\Nincoming.
+Dialogue: 0,0:07:01.51,0:07:04.05,Default,,0,0,0,,Put it on screen!
+Dialogue: 0,0:07:04.14,0:07:07.22,Default,,0,0,0,,Skybyte! The fiend!
+Dialogue: 0,0:07:07.31,0:07:09.27,Default,,0,0,0,,[intense drum beats play]
+Dialogue: 0,0:07:11.10,0:07:13.27,Default,,0,0,0,,-[pew, pew]\N-[smash]
+Dialogue: 0,0:07:13.72,0:07:15.85,Default,,0,0,0,,Gah!
+Dialogue: 0,0:07:15.93,0:07:19.35,Default,,0,0,0,,Did you really think your ploy\Nwould fool me?
+Dialogue: 0,0:07:25.39,0:07:26.89,Default,,0,0,0,,Aghhh!
+Dialogue: 0,0:07:26.97,0:07:29.51,Default,,0,0,0,,You won't get away with this,\NSkybyte.
+Dialogue: 0,0:07:29.60,0:07:31.48,Default,,0,0,0,,Get him outta here!
+Dialogue: 0,0:07:31.56,0:07:33.10,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:07:33.18,0:07:35.47,Default,,0,0,0,,[roar]
+Dialogue: 0,0:07:35.56,0:07:37.85,Default,,0,0,0,,Ooowwww...!
+Dialogue: 0,0:07:41.81,0:07:44.73,Default,,0,0,0,,[Teletraan-X]\NIncoming, it's the Nemesis!
+Dialogue: 0,0:07:45.93,0:07:48.18,Default,,0,0,0,,-[pew, pew]\N-[blast]
+Dialogue: 0,0:07:50.89,0:07:53.85,Default,,0,0,0,,-All power to--\N-Alert! Shields offline.
+Dialogue: 0,0:07:53.93,0:07:55.64,Default,,0,0,0,,Alert! Massive impact.
+Dialogue: 0,0:07:55.72,0:07:58.10,Default,,0,0,0,,Damage across decks 1\Nthrough 32.
+Dialogue: 0,0:07:58.18,0:08:01.06,Default,,0,0,0,,[Teletraan-X]\NI'm getting scared! Alert!
+Dialogue: 0,0:08:01.14,0:08:03.06,Default,,0,0,0,,Hah! Ugh...!
+Dialogue: 0,0:08:06.93,0:08:08.81,Default,,0,0,0,,Gah..!
+Dialogue: 0,0:08:11.89,0:08:13.81,Default,,0,0,0,,-[boom]\N-Oof!
+Dialogue: 0,0:08:15.72,0:08:17.51,Default,,0,0,0,,[smash]
+Dialogue: 0,0:08:19.35,0:08:20.93,Default,,0,0,0,,Yes...!
+Dialogue: 0,0:08:21.01,0:08:23.68,Default,,0,0,0,,Blast them to pieces!
+Dialogue: 0,0:08:23.76,0:08:25.59,Default,,0,0,0,,We're going...
+Dialogue: 0,0:08:25.68,0:08:28.01,Default,,0,0,0,,...doooown!!
+Dialogue: 0,0:08:28.10,0:08:31.39,Default,,0,0,0,,You idiots!\NI must speak to the guardian!
+Dialogue: 0,0:08:31.47,0:08:33.64,Default,,0,0,0,,-Now!\N-Huhhhh...!
+Dialogue: 0,0:08:35.31,0:08:38.31,Default,,0,0,0,,-Cheetor!\N-Huh?
+Dialogue: 0,0:08:38.39,0:08:40.39,Default,,0,0,0,,USE THE ALLSPARK!
+Dialogue: 0,0:08:42.06,0:08:43.69,Default,,0,0,0,,Aaaaahhh!
+Dialogue: 0,0:08:43.76,0:08:45.97,Default,,0,0,0,,Bumblebee!
+Dialogue: 0,0:08:46.06,0:08:48.14,Default,,0,0,0,,[ethereal chanting]
+Dialogue: 0,0:09:20.06,0:09:22.98,Default,,0,0,0,,They must not use\Nthe SpaceBridge!
+Dialogue: 0,0:09:23.06,0:09:25.10,Default,,0,0,0,,They will not.
+Dialogue: 0,0:09:30.06,0:09:32.19,Default,,0,0,0,,[boom]
+Dialogue: 0,0:09:34.51,0:09:36.64,Default,,0,0,0,,No! We were so close!
+Dialogue: 0,0:09:41.81,0:09:42.98,Default,,0,0,0,,How will we get home now?
+Dialogue: 0,0:09:43.06,0:09:46.14,Default,,0,0,0,,We must go the only\Nway we can.
+Dialogue: 0,0:09:46.22,0:09:47.30,Default,,0,0,0,,[all] Optimus!
+Dialogue: 0,0:09:47.39,0:09:51.14,Default,,0,0,0,,Teletraan-X,\Nset a course for Cybertron.
+Dialogue: 0,0:09:55.06,0:09:58.19,Default,,0,0,0,,What? Why did you destroy the\NSpaceBridge?
+Dialogue: 0,0:09:58.26,0:09:59.68,Default,,0,0,0,,I did not.
+Dialogue: 0,0:09:59.76,0:10:02.76,Default,,0,0,0,,The Autobots were deceived\Nby my hard-light hologram.
+Dialogue: 0,0:10:04.93,0:10:08.89,Default,,0,0,0,,Hmm, well done, Shockwave.
+Dialogue: 0,0:10:08.97,0:10:12.01,Default,,0,0,0,,Take us through the SpaceBridge.
+Dialogue: 0,0:10:12.10,0:10:15.06,Default,,0,0,0,,When the Autobots arrive\Non Cybertron,
+Dialogue: 0,0:10:15.14,0:10:17.85,Default,,0,0,0,,we will be waiting for them.
+Dialogue: 0,0:10:31.01,0:10:35.93,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:10:38.68,0:10:41.10,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
